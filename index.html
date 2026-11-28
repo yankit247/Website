@@ -3,139 +3,246 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ankit Yadav | Geospatial Lead & PhD Scholar (IIT Kanpur)</title>
+  <title>Ankit Yadav | Geospatial Lead &amp; PhD Scholar, IIT Kanpur</title>
+  <meta name="description" content="Ankit Yadav — Geospatial Technical Lead at TerrAqua UAV Solutions and PhD scholar in Earth Science at IIT Kanpur. UAV-LiDAR 3D point clouds, Himalayan sediment dynamics, cascading hazard modelling and GeoAI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-flex">
-      <a href="index.html" class="brand">Ankit Yadav</a>
-      <nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="site-name">Ankit Yadav</a>
+      <nav class="nav" id="nav">
         <a href="index.html" class="active">Home</a>
-        <a href="about.html">Research & Publications</a>
+        <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="about.html">Publications &amp; Talks</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <span class="badge">IIT Kanpur • TerrAqua UAV Solutions</span>
-      <h1>LiDAR &amp; Geospatial Lead | PhD Scholar in Earth Science</h1>
-      <p class="subtitle">
-        Specializing in UAV-LiDAR 3D point cloud engineering, Himalayan sediment dynamics, 
-        cascading multi-hazard modeling, and automated GeoAI pipelines.
-      </p>
-      <div class="hero-actions">
-        <a href="about.html" class="btn primary">Explore Research &amp; CV</a>
-        <a href="mailto:ankity22@iitk.ac.in" class="btn secondary">Get in Touch</a>
+  <main>
+    <section class="intro">
+      <div class="wrap intro-grid">
+        <div>
+          <div class="label">IIT Kanpur · TerrAqua UAV Solutions</div>
+          <h1>Ankit Yadav</h1>
+          <p class="role">LiDAR &amp; Geospatial Lead · PhD Scholar in Earth Science</p>
+          <p class="lead">
+            I work on UAV-LiDAR 3D point cloud engineering, Himalayan sediment dynamics, cascading multi-hazard modelling and automated GeoAI pipelines, combining industry delivery at TerrAqua with doctoral research at IIT Kanpur under Prof. Rajiv Sinha.
+          </p>
+          <div class="btn-row">
+            <a href="about.html" class="btn btn-solid">Publications &amp; Talks</a>
+            <a href="#contact" class="btn btn-line">Get in Touch</a>
+          </div>
+          <div class="links">
+            <a href="https://github.com/yankit247" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.kaggle.com/yankit247" target="_blank" rel="noopener">Kaggle</a>
+            <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
+            <a href="https://www.linkedin.com/in/ankit-yadav-273377179" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="images/hero-pointcloud.png" alt="Schematic UAV-LiDAR point cloud of mountain terrain coloured by elevation" />
+          <figcaption>Schematic illustration of a LiDAR point cloud coloured by elevation (not measured data).</figcaption>
+        </figure>
       </div>
-      <div class="profile-links">
-        <a href="https://github.com/yankit247" target="_blank">GitHub</a> •
-        <a href="https://www.kaggle.com/yankit247" target="_blank">Kaggle</a> •
-        <a href="https://orcid.org/0009-0008-8230-6076" target="_blank">ORCID</a> •
-        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <main class="container">
-    <section class="section">
-      <h2>Core Competencies</h2>
-      <div class="grid-2">
-        <div class="card">
-          <h3>LiDAR &amp; 3D Point Cloud Engineering</h3>
-          <p>LAStools, PDAL, CloudCompare, Open3D, <code>laspy</code>. Ground filtering, boresight alignment, sub-5cm DTM/DSM/CHM generation, and datasets exceeding 100M+ points.</p>
+    <section class="glance" aria-label="Key figures">
+      <div class="wrap glance-grid">
+        <div class="glance-item"><b>100M+</b><span>LiDAR points per processing pipeline</span></div>
+        <div class="glance-item"><b>40%</b><span>Faster turnaround through Python automation</span></div>
+        <div class="glance-item"><b>&lt; 5 cm</b><span>DTM / DSM / CHM terrain models</span></div>
+        <div class="glance-item"><b>R² &gt; 0.82</b><span>LiDAR crop LAI vs. LI-COR LAI-2200C</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="wrap">
+        <h2 class="section-title">Research &amp; Expertise</h2>
+        <p class="section-sub">Three connected themes: how sediment and hazards move through Himalayan basins, how UAV-LiDAR measures landscapes and crops, and how automation makes both scale.</p>
+
+        <div class="topic">
+          <div>
+            <h3>Himalayan Sediment Dynamics &amp; Cascading Hazards</h3>
+            <p>Couples SWAT/QSWAT+ hydrological routing and grid-based RUSLE erosion with the Sediment Connectivity Index (SCI) and ensemble machine-learning landslide susceptibility (Random Forest, XGBoost, LightGBM, CNN, AHP) across the Alaknanda–Bhagirathi basins. Part of the MOES–UKRI–NERC consortium with Durham, Newcastle, Edinburgh, Bristol and Cambridge Universities.</p>
+            <div class="tags"><span>SWAT+</span><span>RUSLE / SCI</span><span>XGBoost</span><span>CNN</span><span>GeoPandas</span><span>RichDEM</span></div>
+          </div>
+          <figure class="topic-fig">
+            <img src="images/fig-basin.png" alt="Schematic basin map with relief shading, drainage network and landslide scars" />
+            <figcaption>Schematic: drainage network (dark lines) and landslide scars (red triangles) on shaded relief.</figcaption>
+          </figure>
         </div>
-        <div class="card">
-          <h3>Hydrology, Erosion &amp; Hazard Modeling</h3>
-          <p>SWAT/QSWAT+, RUSLE, Sediment Connectivity Index (SCI), Sediment Delivery Ratio (SDR), Landslide Susceptibility (Random Forest, XGBoost, LightGBM, MCDA/AHP).</p>
+
+        <div class="topic flip">
+          <div>
+            <h3>UAV-LiDAR 3D Point Clouds &amp; Precision Agriculture</h3>
+            <p>Automated workflows ingest raw LAS/LAZ clouds of 100M+ points, apply boresight alignment and progressive TIN densification ground filtering, and produce sub-5 cm DTMs, DSMs and canopy height models. Vertical canopy metrics are validated against LI-COR LAI-2200C measurements (R² &gt; 0.82) and fused with multispectral and thermal indices for irrigation decisions.</p>
+            <div class="tags"><span>PDAL</span><span>LAStools</span><span>Open3D</span><span>laspy</span><span>CloudCompare</span><span>RTK/PPK GNSS</span></div>
+          </div>
+          <figure class="topic-fig">
+            <img src="images/fig-canopy.png" alt="Schematic vertical slice of a LiDAR crop canopy with ground points and canopy height profile" />
+            <figcaption>Schematic: vertical LiDAR slice with ground points and canopy height profile (dashed).</figcaption>
+          </figure>
         </div>
-        <div class="card">
-          <h3>UAV &amp; Geodetic Surveying</h3>
-          <p>RTK/PPK GNSS workflows (Trimble R8/R12), multi-sensor aerial missions (LiDAR, Multispectral, Thermal, RGB), LI-COR LAI-2200C, and AWS/soil moisture telemetry.</p>
-        </div>
-        <div class="card">
-          <h3>Geospatial Automation &amp; Earth Observation</h3>
-          <p>Python (Rasterio, GDAL, GeoPandas, Scikit-learn, PyGMTSAR), Google Earth Engine (GEE), ArcGIS Pro, QGIS, Agisoft Metashape, and SNAP.</p>
+
+        <div class="topic" style="grid-template-columns: 1fr;">
+          <div>
+            <h3>Earth Observation &amp; Geospatial Automation</h3>
+            <p>Google Earth Engine and Python workflows process Sentinel-1 SAR/InSAR (PyGMTSAR, SNAP), Sentinel-2 and Landsat 8/9 archives for terrain deformation, land-use classification, flood inundation and crop moisture-stress monitoring, with automated cloud masking, harmonic trend extraction and multi-decadal basin mosaics.</p>
+            <div class="tags"><span>Google Earth Engine</span><span>Sentinel-1/2</span><span>Landsat 8/9</span><span>PyGMTSAR</span><span>Random Forest / SVM</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Experience &amp; Education</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="time">Oct 2024 – Present</div>
-          <h3>Geospatial Technical Lead – Remote Sensing &amp; LiDAR</h3>
-          <p class="org">TerrAqua UAV Solutions Pvt. Ltd. (SIIC, IIT Kanpur)</p>
-          <p>Directing end-to-end UAV-LiDAR projects across infrastructure, mining, and agriculture; architected PDAL/Open3D automation pipelines cutting turnaround time by 40%; mentoring GIS engineering teams.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="time">Aug 2024 – Present</div>
-          <h3>PhD in Earth Science (CPI: 8.63/10)</h3>
-          <p class="org">Indian Institute of Technology Kanpur • Supervisor: Prof. Rajiv Sinha</p>
-          <p>Researching sediment dynamics, hillslope-channel connectivity, and cascading landslide-flood hazards in the Alaknanda–Bhagirathi basins (MOES-UKRI-NERC Garhwal Himalaya Consortium).</p>
-        </div>
-        <div class="timeline-item">
-          <div class="time">Jul 2023 – Oct 2024</div>
-          <h3>Research Analyst – Remote Sensing &amp; GIS</h3>
-          <p class="org">TerrAqua UAV Solutions Pvt. Ltd.</p>
-          <p>Fused LiDAR point clouds with multispectral and thermal imagery for vegetation health and industrial volumetric reporting.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="time">2022 – 2024</div>
-          <h3>M.Tech in Geological Technology (CPI: 8.63/10)</h3>
-          <p class="org">Indian Institute of Technology Kanpur • Academic Excellence Award</p>
-          <p>Thesis: <em>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification</em> (R² &gt; 0.82 validated against LI-COR LAI-2200C).</p>
-        </div>
-        <div class="timeline-item">
-          <div class="time">2017 – 2021</div>
-          <h3>B.Tech in Civil Engineering (CPI: 8.29/10)</h3>
-          <p class="org">Rajkiya Engineering College, Kannauj • 3x GATE Qualified</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <h2>Featured Geospatial &amp; Research Projects</h2>
-      <div class="grid-2">
-        <div class="card">
-          <span class="tag">2024 – Present</span>
-          <h3>Alaknanda Basin Cascading Multi-Hazard Framework</h3>
-          <p>Coupling SWAT hydrological routing, RUSLE soil loss, Sediment Connectivity (SCI), and ensemble ML landslide susceptibility across the Garhwal Himalaya.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Jun 2025 – Mar 2026</span>
-          <h3>Satellite Agricultural Phenology &amp; Irrigation Scheduling</h3>
-          <p>Automated Google Earth Engine pipeline processing Sentinel-2 and Landsat 8/9 time-series (NDVI, EVI, LAI, LST) to detect crop moisture stress and optimize irrigation.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Dec 2024 – May 2025</span>
-          <h3>Urban Flood Risk &amp; Wetland Resilience Mapping</h3>
-          <p>Generated 5cm-resolution DEMs for flood-prone urban catchments in Kanpur to simulate rainfall inundation and model wetland buffering zones.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Oct 2023 – Dec 2024</span>
-          <h3>Drone-Based Volumetric Audits (Mining &amp; Landfill)</h3>
-          <p>Executed multi-temporal UAV-LiDAR change detection for sand mining sites and the IIT Kanpur landfill, achieving 98%+ volumetric accuracy.</p>
+    <section class="section alt" id="projects">
+      <div class="wrap">
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-sub">A selection of research and delivery work across hazards, LiDAR and earth observation.</p>
+        <div class="proj-grid">
+          <article class="proj">
+            <div class="when">2024 – Present</div>
+            <h3>Alaknanda Basin Cascading Multi-Hazard &amp; Sediment Routing</h3>
+            <p>SWAT+ routing coupled with RUSLE erosion, Sediment Connectivity Index and ensemble ML landslide susceptibility across the Garhwal Himalaya.</p>
+            <div class="tags"><span>XGBoost</span><span>CNN</span><span>SWAT+</span><span>Python</span></div>
+          </article>
+          <article class="proj">
+            <div class="when">R² &gt; 0.82</div>
+            <h3>3D Point Cloud Canopy Profiling for Crop LAI Estimation</h3>
+            <p>Vertical LiDAR structural metrics and LAStools ground-vegetation classification to predict cropland Leaf Area Index, validated against LI-COR LAI-2200C.</p>
+            <div class="tags"><span>LAStools</span><span>PDAL</span><span>Scikit-learn</span></div>
+          </article>
+          <article class="proj">
+            <div class="when">98%+ volumetric accuracy</div>
+            <h3>Drone &amp; Satellite Volumetric Audits (Mining &amp; Landfill)</h3>
+            <p>Multi-temporal change detection for sand mining compliance in Tamil Nadu (Enforcement Directorate) and the IIT Kanpur landfill using RTK/PPK GNSS and sub-5 cm DTMs.</p>
+            <div class="tags"><span>Open3D</span><span>PDAL</span><span>Trimble R8/R12</span></div>
+          </article>
+          <article class="proj">
+            <div class="when">2025 – 2026</div>
+            <h3>Satellite Crop Phenology &amp; Moisture-Stress Decision Support</h3>
+            <p>Automated Google Earth Engine pipeline fusing Sentinel-2 and Landsat 8/9 time series (NDVI, EVI, LAI, LST) for weekly irrigation scheduling.</p>
+            <div class="tags"><span>Google Earth Engine</span><span>Sentinel-2</span><span>Landsat</span></div>
+          </article>
+          <article class="proj">
+            <div class="when">5 cm DEM</div>
+            <h3>Flood Disaster Response &amp; Urban Inundation Modelling</h3>
+            <p>UAV, satellite and field sensor data integrated into 5 cm terrain models, urban flood inundation simulations and GIS wetland buffering models (NTT DATA).</p>
+            <div class="tags"><span>QGIS</span><span>ArcGIS Pro</span><span>Hydro-simulation</span></div>
+          </article>
+          <article class="proj">
+            <div class="when">CAD + GIS</div>
+            <h3>ML Land-Use Classification &amp; High-Resolution Property Digitisation</h3>
+            <p>Supervised Random Forest and SVM satellite classification with sub-decimeter drone orthomosaics for urban and cadastral boundary mapping.</p>
+            <div class="tags"><span>Random Forest</span><span>SVM</span><span>OpenCV</span><span>AutoCAD</span></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact-box">
-      <h2>Contact &amp; Collaboration</h2>
-      <p>Department of Earth Science, Indian Institute of Technology Kanpur, Kanpur, India</p>
-      <p><strong>Email:</strong> <a href="mailto:ankity22@iitk.ac.in">ankity22@iitk.ac.in</a> | <strong>Phone:</strong> +91-9616019284</p>
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <p class="section-sub">Industry leadership alongside doctoral research.</p>
+        <div class="two-col">
+          <div>
+            <h3 class="col-head">Professional</h3>
+            <div class="entry">
+              <div class="when">Oct 2024 – Present</div>
+              <h4>Geospatial Technical Lead — Remote Sensing &amp; LiDAR</h4>
+              <div class="org">TerrAqua UAV Solutions Pvt. Ltd. (SIIC, IIT Kanpur)</div>
+              <p>Directing end-to-end UAV-LiDAR and GeoAI workflows across infrastructure, mining and agriculture. Built Python/PDAL/Open3D automation cutting turnaround by 40% and mentor GIS engineering teams.</p>
+            </div>
+            <div class="entry">
+              <div class="when">Sep 2024 – Present</div>
+              <h4>Sponsored Research Scholar — MOES–UKRI–NERC</h4>
+              <div class="org">Dynamic Risk Forecasts for Multihazard Cascades in the Garhwal Himalaya</div>
+              <p>Forecasting interconnected landslide dam bursts, debris flows and sediment-driven floods with UK partner universities.</p>
+            </div>
+            <div class="entry">
+              <div class="when">Jul 2023 – Oct 2024</div>
+              <h4>Research Analyst — Remote Sensing &amp; GIS</h4>
+              <div class="org">TerrAqua UAV Solutions Pvt. Ltd.</div>
+              <p>Multispectral, thermal and LiDAR data fusion for vegetation health analytics, DEM generation and volumetric reporting.</p>
+            </div>
+          </div>
+          <div>
+            <h3 class="col-head">Education</h3>
+            <div class="entry">
+              <div class="when">Aug 2024 – Present · CPI 8.63 / 10</div>
+              <h4>PhD in Earth Science</h4>
+              <div class="org">Indian Institute of Technology Kanpur · Supervisor: Prof. Rajiv Sinha</div>
+              <p><em>Sediment Dynamics and Associated Cascading Hazards in the Alaknanda Basin: A Geospatial and Process-Based Framework.</em></p>
+            </div>
+            <div class="entry">
+              <div class="when">2022 – 2024 · CPI 8.63 / 10</div>
+              <h4>M.Tech in Geological Technology</h4>
+              <div class="org">IIT Kanpur · Academic Excellence Award</div>
+              <p>Thesis: <em>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification</em> (R² &gt; 0.82 against LI-COR LAI-2200C).</p>
+            </div>
+            <div class="entry">
+              <div class="when">2017 – 2021 · CPI 8.29 / 10</div>
+              <h4>B.Tech in Civil Engineering</h4>
+              <div class="org">Rajkiya Engineering College, Kannauj</div>
+              <p>GATE Civil Engineering qualified three consecutive years (2021–2023, best AIR 4563); qualified the HPCL Graduate Engineer Trainee technical interview.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-sub">Tools and instruments used across research and delivery.</p>
+        <div class="skills">
+          <div><h4>AI / ML</h4><p>Scikit-learn, XGBoost, LightGBM, Keras / CNN, Random Forest, SVM, MCDA / AHP, OpenCV</p></div>
+          <div><h4>Geospatial Data Science</h4><p>Python, Rasterio, GDAL, GeoPandas, Shapely, RichDEM, NumPy, SciPy, MATLAB</p></div>
+          <div><h4>LiDAR &amp; Photogrammetry</h4><p>PDAL, LAStools, Open3D, laspy, pylidar, CloudCompare, Agisoft Metashape</p></div>
+          <div><h4>EO, Models &amp; Sensors</h4><p>Google Earth Engine, ArcGIS Pro, QGIS, SNAP, PyGMTSAR, SWAT+ / RUSLE, Trimble R8/R12, LI-COR LAI-2200C</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap contact-box">
+        <div>
+          <h2>Get in Touch</h2>
+          <p>Open to research collaboration, technical advisory and UAV-LiDAR / geospatial AI projects.</p>
+          <div class="contact-list">
+            <div><b>Address:</b> Department of Earth Science, Indian Institute of Technology Kanpur, UP 208016</div>
+            <div><b>Email:</b> <a href="mailto:ankity22@iitk.ac.in">ankity22@iitk.ac.in</a></div>
+            <div><b>Phone:</b> <a href="tel:+919616019284">+91-9616019284</a></div>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <a href="mailto:ankity22@iitk.ac.in?subject=Research%20Collaboration" class="btn btn-solid">Email Ankit Yadav</a>
+          <a href="about.html" class="btn btn-line">Publications &amp; Talks</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <p>&copy; <span id="year"></span> Ankit Yadav. Built for static deployment.</p>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>&copy; <span id="year"></span> Ankit Yadav · Department of Earth Science, IIT Kanpur</div>
+      <div>
+        <a href="https://github.com/yankit247" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.kaggle.com/yankit247" target="_blank" rel="noopener">Kaggle</a>
+        <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
+      </div>
     </div>
   </footer>
+
   <script src="main.js"></script>
 </body>
 </html>
