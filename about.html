@@ -4,84 +4,286 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Publications &amp; Talks | Ankit Yadav</title>
+  <meta name="description" content="Publications, ResearchGate articles, conference papers, international talks, leadership and honours of Ankit Yadav, PhD scholar in Earth Science at IIT Kanpur." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
 </head>
 <body>
-  <header class="site-header">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
-      <a href="index.html" class="site-name">Ankit Yadav</a>
-      <nav class="nav" id="nav">
+      <a href="index.html" class="site-brand">Ankit Yadav</a>
+      <nav class="nav" id="nav" aria-label="Primary">
         <a href="index.html">Home</a>
+        <a href="index.html#publications">Papers</a>
         <a href="index.html#research">Research</a>
         <a href="index.html#projects">Projects</a>
         <a href="index.html#experience">Experience</a>
         <a href="about.html" class="active">Publications &amp; Talks</a>
         <a href="index.html#contact">Contact</a>
       </nav>
-      <button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-      </button>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="page-head">
       <div class="wrap">
-        <div class="label">Scholarly Record</div>
         <h1>Publications, Talks &amp; Leadership</h1>
         <p>Doctoral researcher at IIT Kanpur, advised by Prof. Rajiv Sinha, working on quantitative geomorphology, sediment connectivity, UAV-LiDAR remote sensing and international multi-hazard consortia.</p>
-        <div class="links">
-          <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID 0009-0008-8230-6076</a>
-          <span>Google Scholar: Ankit-yadav</span> &nbsp;
-          <span>ResearchGate: Ankit-Yadav-88</span>
+        <div class="profile-links">
+          <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener">ResearchGate: Ankit-Yadav-88</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID: 0009-0008-8230-6076</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>Google Scholar: Ankit-yadav</span>
+        </div>
+
+        <div class="metrics-bar">
+          <div class="metric-tile"><b>4</b><span>ResearchGate publications</span></div>
+          <div class="metric-tile"><b>154</b><span>Total ResearchGate reads</span></div>
+          <div class="metric-tile"><b>1</b><span>Journal article (Current Science)</span></div>
+          <div class="metric-tile"><b>3</b><span>Manuscripts in preparation</span></div>
+          <div class="metric-tile"><b>8</b><span>Talks &amp; workshops</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="papers">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Publications &amp; Conference Papers</h2>
+            <p class="section-sub">Peer-reviewed articles, conference papers and manuscripts in preparation.</p>
+          </div>
+          <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener" class="btn btn-line btn-sm">ResearchGate Profile</a>
+        </div>
+
+        <div class="reads-panel" id="readsPanel">
+          <div class="reads-panel-head">
+            <h3>ResearchGate Readership Snapshot</h3>
+            <span>154 reads across 4 listed items (Dec 2026)</span>
+          </div>
+          <div class="reads-bars">
+            <div class="reads-row">
+              <div class="reads-label" title="Lessons from the 2026 Rasuwa episode for the Garhwal Himalaya, Uttarakhand">Rasuwa episode · <em>Current Science</em> (Oct 2026)</div>
+              <div class="reads-track"><div class="reads-fill" data-pct="100"></div></div>
+              <div class="reads-val">127 reads</div>
+            </div>
+            <div class="reads-row secondary">
+              <div class="reads-label" title="Pre-event Sediment-Connectivity Conditions along the 2025 Dharali Debris-Flow Pathway">2025 Dharali debris-flow pathway (Nov 2026)</div>
+              <div class="reads-track"><div class="reads-fill" data-pct="15.7"></div></div>
+              <div class="reads-val">20 reads</div>
+            </div>
+            <div class="reads-row secondary">
+              <div class="reads-label" title="Point Cloud Classification and Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR datasets">UAV-LiDAR cropland LAI estimation (Dec 2025)</div>
+              <div class="reads-track"><div class="reads-fill" data-pct="3.15"></div></div>
+              <div class="reads-val">4 reads</div>
+            </div>
+            <div class="reads-row secondary">
+              <div class="reads-label" title="Cascading Landslide-Sediment Hazards in the Alaknanda Basin">Alaknanda cascading hazards (Nov 2026)</div>
+              <div class="reads-track"><div class="reads-fill" data-pct="2.36"></div></div>
+              <div class="reads-val">3 reads</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="pubFilters" role="group" aria-label="Filter publications">
+            <button class="filter-pill active" data-pub-filter="all">All (7)</button>
+            <button class="filter-pill" data-pub-filter="article">Article (1)</button>
+            <button class="filter-pill" data-pub-filter="conference">Conference (3)</button>
+            <button class="filter-pill" data-pub-filter="first-author">First Author (5)</button>
+            <button class="filter-pill" data-pub-filter="prep">In Preparation (3)</button>
+          </div>
+          <div class="search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="search" id="pubSearch" class="search-input" placeholder="Search title, author, journal…" aria-label="Search publications" />
+          </div>
+        </div>
+
+        <div class="pub-rows" id="pubList">
+          <article class="pub-row pub-item" data-types="conference first-author">
+            <div class="pub-side">
+              <span class="pub-date">November 2026</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">3 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/419113606_Cascading_Landslide-Sediment_Hazards_in_the_Alaknanda_Basin_Sediment_Connectivity_Process_Interactions_and_Future_Climate_Risk" target="_blank" rel="noopener">
+                  Cascading Landslide-Sediment Hazards in the Alaknanda Basin: Sediment Connectivity, Process Interactions, and Future Climate Risk
+                </a>
+              </h3>
+              <p class="pub-authors"><strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/419113606_Cascading_Landslide-Sediment_Hazards_in_the_Alaknanda_Basin_Sediment_Connectivity_Process_Interactions_and_Future_Climate_Risk" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="alaknanda2026">Cite / BibTeX</button>
+                <span class="rg-id">RG 419113606</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row pub-item" data-types="conference">
+            <div class="pub-side">
+              <span class="pub-date">November 2026</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">20 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/417586574_Pre-event_Sediment-Connectivity_Conditions_along_the_2025_Dharali_Debris-_Flow_Pathway_and_Their_Implications_for_Hazard_Assessment" target="_blank" rel="noopener">
+                  Pre-event Sediment-Connectivity Conditions along the 2025 Dharali Debris-Flow Pathway and Their Implications for Hazard Assessment
+                </a>
+              </h3>
+              <p class="pub-authors">Faisal Imam Umrani, Rahul Devrani, <strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/417586574_Pre-event_Sediment-Connectivity_Conditions_along_the_2025_Dharali_Debris-_Flow_Pathway_and_Their_Implications_for_Hazard_Assessment" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="dharali2026">Cite / BibTeX</button>
+                <span class="rg-id">RG 417586574</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row pub-item" data-types="article">
+            <div class="pub-side">
+              <span class="pub-date">October 2026</span>
+              <span class="pub-type">Journal Article</span>
+              <span class="pub-reads">127 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/415460599_Lessons_from_the_2026_Rasuwa_episode_for_the_Garhwal_Himalaya_Uttarakhand" target="_blank" rel="noopener">
+                  Lessons from the 2026 Rasuwa episode for the Garhwal Himalaya, Uttarakhand
+                </a>
+              </h3>
+              <p class="pub-authors">Vipin Kumar, Rajiv Sinha, Hugh Sinclair, <strong>Ankit Yadav</strong></p>
+              <p class="pub-venue"><em>Current Science</em></p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/415460599_Lessons_from_the_2026_Rasuwa_episode_for_the_Garhwal_Himalaya_Uttarakhand" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="rasuwa2026">Cite / BibTeX</button>
+                <span class="rg-id">RG 415460599</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row pub-item" data-types="conference first-author">
+            <div class="pub-side">
+              <span class="pub-date">December 2025</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">4 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/419115121_Point_Cloud_Classification_and_Estimation_of_Leaf_Area_Index_LAI_of_Croplands_using_UAV-based_LiDAR_datasets" target="_blank" rel="noopener">
+                  Point Cloud Classification and Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR datasets
+                </a>
+              </h3>
+              <p class="pub-authors"><strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/419115121_Point_Cloud_Classification_and_Estimation_of_Leaf_Area_Index_LAI_of_Croplands_using_UAV-based_LiDAR_datasets" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="lai2025">Cite / BibTeX</button>
+                <span class="rg-id">RG 419115121</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Manuscripts in Preparation -->
+          <article class="pub-row pub-item" data-types="prep first-author">
+            <div class="pub-side">
+              <span class="pub-date">In preparation</span>
+              <span class="pub-type">First author</span>
+            </div>
+            <div class="pub-main">
+              <h3>Morphometric Controls, Temporal Evolution, and Geomorphic Drivers of Landslides: Implications for Cascading Hazards in the Alaknanda Basin</h3>
+              <p class="pub-authors"><strong>Yadav, A.*</strong>, Kumar, V., Milledge, D., Clubb, F., Harvey, E., and Sinha, R.</p>
+            </div>
+          </article>
+
+          <article class="pub-row pub-item" data-types="prep first-author">
+            <div class="pub-side">
+              <span class="pub-date">In preparation</span>
+              <span class="pub-type">First author</span>
+            </div>
+            <div class="pub-main">
+              <h3>Cascading Landslide-Sediment Hazards in the Alaknanda Basin, Western Himalaya: Sediment Connectivity, Process Interactions, and Future Climate Risk</h3>
+              <p class="pub-authors"><strong>Yadav, A.*</strong>, Clubb, F., Harvey, E., and Sinha, R.</p>
+            </div>
+          </article>
+
+          <article class="pub-row pub-item" data-types="prep first-author">
+            <div class="pub-side">
+              <span class="pub-date">In preparation</span>
+              <span class="pub-type">First author</span>
+            </div>
+            <div class="pub-main">
+              <h3>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification</h3>
+              <p class="pub-authors"><strong>Yadav, A.*</strong> and Sinha, R.</p>
+            </div>
+          </article>
+        </div>
+        <div class="empty-state" id="pubEmpty" hidden>No publications match your current filter or search term.</div>
+      </div>
+    </section>
+
+    <section class="section alt" id="talks">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Conferences &amp; Workshops</h2>
+            <p class="section-sub">International presentations, newest first.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="talkFilters" role="group" aria-label="Filter conferences and talks">
+            <button class="filter-pill active" data-talk-filter="all">All (8)</button>
+            <button class="filter-pill" data-talk-filter="oral">Oral (3)</button>
+            <button class="filter-pill" data-talk-filter="poster">Poster (3)</button>
+            <button class="filter-pill" data-talk-filter="workshop">Workshop / Session (2)</button>
+          </div>
+        </div>
+
+        <div class="talks-list" id="talkList">
+          <div class="talk" data-talk-type="oral"><div class="date">2027<span class="type">Oral</span></div><div><h4>XXII INQUA Congress — Lucknow, India</h4><p>Sediment Dynamics as a Driver of Cascading Hazards in the Alaknanda-Bhagirathi Basin: An Integrated Framework for Erosion, Connectivity, and Transport Assessment.</p></div></div>
+          <div class="talk" data-talk-type="oral"><div class="date">Sep 2026<span class="type">Oral</span></div><div><h4>11th IAG International Conference on Geomorphology — Vilnius, Lithuania</h4><p>Connectivity between hillslope and channel sediment stores in the Indian Himalaya.</p></div></div>
+          <div class="talk" data-talk-type="oral"><div class="date">May 2026<span class="type">Oral</span></div><div><h4>7th World Landslide Forum (WLF7) — New Delhi, India</h4><p>Cascading Landslide-Sediment Hazards in the Alaknanda Basin: Sediment Connectivity, Process Interactions, and Future Climate Risk.</p></div></div>
+          <div class="talk" data-talk-type="poster"><div class="date">May 2026<span class="type">Poster</span></div><div><h4>EGU General Assembly 2026 — Vienna, Austria</h4><p>Connectivity between hillslope and channel sediment stores and links to cascading hazards in the Indian Himalaya.</p></div></div>
+          <div class="talk" data-talk-type="poster"><div class="date">Dec 2025<span class="type">Poster</span></div><div><h4>American Geophysical Union (AGU 2025) — New Orleans, USA</h4><p>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification.</p></div></div>
+          <div class="talk" data-talk-type="poster"><div class="date">May 2025<span class="type">Poster</span></div><div><h4>Asia Oceania Geosciences Society (AOGS 2025) — Singapore</h4><p>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification.</p></div></div>
+          <div class="talk" data-talk-type="workshop"><div class="date">May 2025<span class="type">Technical session</span></div><div><h4>Symposium on Geospatial Techniques &amp; GeoSmart India 2025</h4><p>Geomorphic Controls of Sediment Dynamics and Cascading Hazards in the Alaknanda Basin (panel incl. Prof. Edward Park, NTU Singapore).</p></div></div>
+          <div class="talk" data-talk-type="workshop"><div class="date">Mar 2025 – 2026<span class="type">Workshop</span></div><div><h4>MOES–UKRI–NERC Garhwal Himalaya Hazard Workshops</h4><p>Stakeholder workshops (Doon University &amp; IIT Kanpur) contributing geospatial hazard datasets for disaster mitigation practitioners.</p></div></div>
         </div>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap">
-        <h2 class="section-title">First-Author Manuscripts</h2>
-        <p class="section-sub">In preparation.</p>
-        <div class="pub">
-          <div class="tag">Geomorphology &amp; cascading hazards</div>
-          <h3>Morphometric Controls, Temporal Evolution, and Geomorphic Drivers of Landslides: Implications for Cascading Hazards in the Alaknanda Basin</h3>
-          <p class="authors"><strong>Yadav, A.*</strong>, Kumar, V., Milledge, D., Clubb, F., Harvey, E., and Sinha, R.</p>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Leadership &amp; Honours</h2>
+            <p class="section-sub">Academic governance, teaching and recognitions.</p>
+          </div>
         </div>
-        <div class="pub">
-          <div class="tag">Sediment connectivity &amp; climate risk</div>
-          <h3>Cascading Landslide-Sediment Hazards in the Alaknanda Basin, Western Himalaya: Sediment Connectivity, Process Interactions, and Future Climate Risk</h3>
-          <p class="authors"><strong>Yadav, A.*</strong>, Clubb, F., Harvey, E., and Sinha, R.</p>
-        </div>
-        <div class="pub">
-          <div class="tag">UAV-LiDAR &amp; precision agriculture</div>
-          <h3>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification</h3>
-          <p class="authors"><strong>Yadav, A.*</strong> and Sinha, R.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="wrap">
-        <h2 class="section-title">Conferences &amp; Workshops</h2>
-        <p class="section-sub">International presentations, newest first.</p>
-        <div class="talk"><div class="date">2027<span class="type">Oral</span></div><div><h4>XXII INQUA Congress — Lucknow, India</h4><p>Sediment Dynamics as a Driver of Cascading Hazards in the Alaknanda-Bhagirathi Basin: An Integrated Framework for Erosion, Connectivity, and Transport Assessment.</p></div></div>
-        <div class="talk"><div class="date">Sep 2026<span class="type">Oral</span></div><div><h4>11th IAG International Conference on Geomorphology — Vilnius, Lithuania</h4><p>Connectivity between hillslope and channel sediment stores in the Indian Himalaya.</p></div></div>
-        <div class="talk"><div class="date">May 2026<span class="type">Oral</span></div><div><h4>7th World Landslide Forum (WLF7) — New Delhi, India</h4><p>Cascading Landslide-Sediment Hazards in the Alaknanda Basin: Sediment Connectivity, Process Interactions, and Future Climate Risk.</p></div></div>
-        <div class="talk"><div class="date">May 2026<span class="type">Poster</span></div><div><h4>EGU General Assembly 2026 — Vienna, Austria</h4><p>Connectivity between hillslope and channel sediment stores and links to cascading hazards in the Indian Himalaya.</p></div></div>
-        <div class="talk"><div class="date">Dec 2025<span class="type">Poster</span></div><div><h4>American Geophysical Union (AGU 2025) — New Orleans, USA</h4><p>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification.</p></div></div>
-        <div class="talk"><div class="date">May 2025<span class="type">Poster</span></div><div><h4>Asia Oceania Geosciences Society (AOGS 2025) — Singapore</h4><p>Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR 3D Point Cloud Classification.</p></div></div>
-        <div class="talk"><div class="date">May 2025<span class="type">Technical session</span></div><div><h4>Symposium on Geospatial Techniques &amp; GeoSmart India 2025</h4><p>Geomorphic Controls of Sediment Dynamics and Cascading Hazards in the Alaknanda Basin (panel incl. Prof. Edward Park, NTU Singapore).</p></div></div>
-        <div class="talk"><div class="date">Mar 2025 – 2026<span class="type">Workshop</span></div><div><h4>MOES–UKRI–NERC Garhwal Himalaya Hazard Workshops</h4><p>Stakeholder workshops (Doon University &amp; IIT Kanpur) contributing geospatial hazard datasets for disaster mitigation practitioners.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <h2 class="section-title">Leadership &amp; Honours</h2>
-        <p class="section-sub">Academic governance, teaching and recognitions.</p>
         <div class="two-col">
           <div>
             <h3 class="col-head">Positions of Responsibility (IIT Kanpur)</h3>
@@ -109,9 +311,41 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div>&copy; <span id="year"></span> Ankit Yadav · Department of Earth Science, IIT Kanpur</div>
-      <div><a href="index.html">← Back to Home</a></div>
+      <div class="footer-links">
+        <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
+        <a href="index.html">&larr; Back to Home</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Citation Modal -->
+  <div class="modal-backdrop" id="citeModal" role="dialog" aria-modal="true" aria-labelledby="citeModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="citeModalTitle">Cite Publication</h3>
+        <button class="icon-btn" id="closeCite" aria-label="Close citation dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <div class="cite-block-label">
+            <span>Formatted Reference</span>
+            <button class="copy-inline" id="copyApaBtn">Copy</button>
+          </div>
+          <div class="cite-box" id="citeApaText"></div>
+        </div>
+        <div>
+          <div class="cite-block-label">
+            <span>BibTeX</span>
+            <button class="copy-inline" id="copyBibBtn">Copy BibTeX</button>
+          </div>
+          <div class="cite-box"><pre id="citeBibText"></pre></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="main.js"></script>
 </body>

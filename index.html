@@ -3,82 +3,240 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ankit Yadav | Geospatial Lead &amp; PhD Scholar, IIT Kanpur</title>
+  <title>Ankit Yadav | Geospatial Lead &amp; PhD Scholar</title>
   <meta name="description" content="Ankit Yadav — Geospatial Technical Lead at TerrAqua UAV Solutions and PhD scholar in Earth Science at IIT Kanpur. UAV-LiDAR 3D point clouds, Himalayan sediment dynamics, cascading hazard modelling and GeoAI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
 </head>
 <body>
-  <header class="site-header">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
-      <a href="index.html" class="site-name">Ankit Yadav</a>
-      <nav class="nav" id="nav">
+      <a href="index.html" class="site-brand">Ankit Yadav</a>
+      <nav class="nav" id="nav" aria-label="Primary">
         <a href="index.html" class="active">Home</a>
+        <a href="#publications">Papers</a>
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="about.html">Publications &amp; Talks</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-      </button>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="intro">
       <div class="wrap intro-grid">
         <div>
-          <div class="label">IIT Kanpur · TerrAqua UAV Solutions</div>
           <h1>Ankit Yadav</h1>
-          <p class="role">LiDAR &amp; Geospatial Lead · PhD Scholar in Earth Science</p>
+          <p class="role">LiDAR &amp; Geospatial Technical Lead · PhD Scholar in Earth Science</p>
           <p class="lead">
-            I work on UAV-LiDAR 3D point cloud engineering, Himalayan sediment dynamics, cascading multi-hazard modelling and automated GeoAI pipelines, combining industry delivery at TerrAqua with doctoral research at IIT Kanpur under Prof. Rajiv Sinha.
+            I work on UAV-LiDAR 3D point cloud engineering, Himalayan sediment dynamics, cascading multi-hazard modelling and automated GeoAI pipelines — combining applied industry delivery with doctoral research in Earth Science.
           </p>
           <div class="btn-row">
             <a href="about.html" class="btn btn-solid">Publications &amp; Talks</a>
             <a href="#contact" class="btn btn-line">Get in Touch</a>
           </div>
-          <div class="links">
-            <a href="https://github.com/yankit247" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.kaggle.com/yankit247" target="_blank" rel="noopener">Kaggle</a>
+          <div class="profile-links">
+            <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener">ResearchGate</a>
+            <span class="sep" aria-hidden="true">·</span>
             <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
+            <span class="sep" aria-hidden="true">·</span>
+            <a href="https://github.com/yankit247" target="_blank" rel="noopener">GitHub</a>
+            <span class="sep" aria-hidden="true">·</span>
+            <a href="https://www.kaggle.com/yankit247" target="_blank" rel="noopener">Kaggle</a>
+            <span class="sep" aria-hidden="true">·</span>
             <a href="https://www.linkedin.com/in/ankit-yadav-273377179" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
-        <figure class="figure">
-          <img src="images/hero-pointcloud.png" alt="Schematic UAV-LiDAR point cloud of mountain terrain coloured by elevation" />
-          <figcaption>Schematic illustration of a LiDAR point cloud coloured by elevation (not measured data).</figcaption>
+
+        <figure class="hero-visual-card">
+          <div class="viewer-bar">
+            <div class="viewer-tabs" role="tablist" aria-label="Terrain preview mode">
+              <button class="viewer-tab active" data-viewer="interactive" role="tab" aria-selected="true">3D LiDAR View</button>
+              <button class="viewer-tab" data-viewer="schematic" role="tab" aria-selected="false">Schematic</button>
+            </div>
+            <div class="viewer-modes" id="rampControls" aria-label="Point cloud color ramp">
+              <button class="ramp-btn active" data-ramp="elevation">Elev</button>
+              <button class="ramp-btn" data-ramp="slope">Slope</button>
+              <button class="ramp-btn" data-ramp="class">Class</button>
+            </div>
+          </div>
+          <div class="viewer-stage">
+            <div class="viewer-pane" id="paneInteractive">
+              <canvas id="lidarCanvas" aria-label="Interactive procedural 3D UAV-LiDAR Himalayan terrain point cloud"></canvas>
+              <div class="canvas-hud">
+                <span class="hud-chip" id="hudStats">5,503 pts · drag to orbit</span>
+                <span class="hud-chip hud-ramp-legend">
+                  <span>low</span>
+                  <span class="legend-bar" id="legendBar"></span>
+                  <span>high</span>
+                </span>
+              </div>
+            </div>
+            <div class="viewer-pane" id="paneSchematic" hidden>
+              <img class="viewer-static-img js-zoom" src="images/hero-pointcloud.jpg" alt="Schematic UAV-LiDAR point cloud of mountain terrain coloured by elevation" data-caption="Schematic illustration of a UAV-LiDAR point cloud over a Himalayan glacial valley coloured by elevation (not measured data)." />
+            </div>
+          </div>
+          <figcaption class="viewer-caption">
+            <span>Illustrative point cloud of mountain terrain (not measured survey data).</span>
+            <span class="zoom-hint" id="viewerActionHint">Drag / scroll</span>
+          </figcaption>
         </figure>
       </div>
     </section>
 
+    <!-- Key Figures -->
     <section class="glance" aria-label="Key figures">
       <div class="wrap glance-grid">
         <div class="glance-item"><b>100M+</b><span>LiDAR points per processing pipeline</span></div>
         <div class="glance-item"><b>40%</b><span>Faster turnaround through Python automation</span></div>
         <div class="glance-item"><b>&lt; 5 cm</b><span>DTM / DSM / CHM terrain models</span></div>
         <div class="glance-item"><b>R² &gt; 0.82</b><span>LiDAR crop LAI vs. LI-COR LAI-2200C</span></div>
+        <div class="glance-item"><b>4 Papers</b><span>154 reads on ResearchGate (2025–2026)</span></div>
       </div>
     </section>
 
-    <section class="section" id="research">
+    <!-- Selected Research Papers -->
+    <section class="section" id="publications">
       <div class="wrap">
-        <h2 class="section-title">Research &amp; Expertise</h2>
-        <p class="section-sub">Three connected themes: how sediment and hazards move through Himalayan basins, how UAV-LiDAR measures landscapes and crops, and how automation makes both scale.</p>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Selected Research Papers</h2>
+            <p class="section-sub">Recent journal articles and conference papers indexed on ResearchGate (2025–2026).</p>
+          </div>
+          <a href="about.html" class="btn btn-line btn-sm">Full Publication Record</a>
+        </div>
+
+        <div class="pub-rows">
+          <article class="pub-row">
+            <div class="pub-side">
+              <span class="pub-date">October 2026</span>
+              <span class="pub-type">Journal Article</span>
+              <span class="pub-reads">127 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/415460599_Lessons_from_the_2026_Rasuwa_episode_for_the_Garhwal_Himalaya_Uttarakhand" target="_blank" rel="noopener">
+                  Lessons from the 2026 Rasuwa episode for the Garhwal Himalaya, Uttarakhand
+                </a>
+              </h3>
+              <p class="pub-authors">Vipin Kumar, Rajiv Sinha, Hugh Sinclair, <strong>Ankit Yadav</strong></p>
+              <p class="pub-venue"><em>Current Science</em></p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/415460599_Lessons_from_the_2026_Rasuwa_episode_for_the_Garhwal_Himalaya_Uttarakhand" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="rasuwa2026">Cite / BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row">
+            <div class="pub-side">
+              <span class="pub-date">November 2026</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">20 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/417586574_Pre-event_Sediment-Connectivity_Conditions_along_the_2025_Dharali_Debris-_Flow_Pathway_and_Their_Implications_for_Hazard_Assessment" target="_blank" rel="noopener">
+                  Pre-event Sediment-Connectivity Conditions along the 2025 Dharali Debris-Flow Pathway and Their Implications for Hazard Assessment
+                </a>
+              </h3>
+              <p class="pub-authors">Faisal Imam Umrani, Rahul Devrani, <strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/417586574_Pre-event_Sediment-Connectivity_Conditions_along_the_2025_Dharali_Debris-_Flow_Pathway_and_Their_Implications_for_Hazard_Assessment" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="dharali2026">Cite / BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row">
+            <div class="pub-side">
+              <span class="pub-date">November 2026</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">3 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/419113606_Cascading_Landslide-Sediment_Hazards_in_the_Alaknanda_Basin_Sediment_Connectivity_Process_Interactions_and_Future_Climate_Risk" target="_blank" rel="noopener">
+                  Cascading Landslide-Sediment Hazards in the Alaknanda Basin: Sediment Connectivity, Process Interactions, and Future Climate Risk
+                </a>
+              </h3>
+              <p class="pub-authors"><strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/419113606_Cascading_Landslide-Sediment_Hazards_in_the_Alaknanda_Basin_Sediment_Connectivity_Process_Interactions_and_Future_Climate_Risk" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="alaknanda2026">Cite / BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row">
+            <div class="pub-side">
+              <span class="pub-date">December 2025</span>
+              <span class="pub-type">Conference Paper</span>
+              <span class="pub-reads">4 reads</span>
+            </div>
+            <div class="pub-main">
+              <h3>
+                <a href="https://www.researchgate.net/publication/419115121_Point_Cloud_Classification_and_Estimation_of_Leaf_Area_Index_LAI_of_Croplands_using_UAV-based_LiDAR_datasets" target="_blank" rel="noopener">
+                  Point Cloud Classification and Estimation of Leaf Area Index (LAI) of Croplands using UAV-based LiDAR datasets
+                </a>
+              </h3>
+              <p class="pub-authors"><strong>Ankit Yadav</strong>, Rajiv Sinha</p>
+              <div class="pub-links">
+                <a href="https://www.researchgate.net/publication/419115121_Point_Cloud_Classification_and_Estimation_of_Leaf_Area_Index_LAI_of_Croplands_using_UAV-based_LiDAR_datasets" target="_blank" rel="noopener">Read on ResearchGate</a>
+                <button class="btn-text js-cite" data-cite="lai2025">Cite / BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Expertise -->
+    <section class="section alt" id="research">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Research &amp; Expertise</h2>
+            <p class="section-sub">Three connected themes: how sediment and hazards move through Himalayan basins, how UAV-LiDAR measures landscapes and crops, and how automation makes both scale.</p>
+          </div>
+        </div>
 
         <div class="topic">
           <div>
             <h3>Himalayan Sediment Dynamics &amp; Cascading Hazards</h3>
-            <p>Couples SWAT/QSWAT+ hydrological routing and grid-based RUSLE erosion with the Sediment Connectivity Index (SCI) and ensemble machine-learning landslide susceptibility (Random Forest, XGBoost, LightGBM, CNN, AHP) across the Alaknanda–Bhagirathi basins. Part of the MOES–UKRI–NERC consortium with Durham, Newcastle, Edinburgh, Bristol and Cambridge Universities.</p>
+            <p>Couples SWAT/QSWAT+ hydrological routing and grid-based RUSLE erosion with the Sediment Connectivity Index (SCI) and ensemble machine-learning landslide susceptibility (Random Forest, XGBoost, LightGBM, CNN, AHP) across the Alaknanda–Bhagirathi basins.</p>
             <div class="tags"><span>SWAT+</span><span>RUSLE / SCI</span><span>XGBoost</span><span>CNN</span><span>GeoPandas</span><span>RichDEM</span></div>
           </div>
           <figure class="topic-fig">
-            <img src="images/fig-basin.png" alt="Schematic basin map with relief shading, drainage network and landslide scars" />
-            <figcaption>Schematic: drainage network (dark lines) and landslide scars (red triangles) on shaded relief.</figcaption>
+            <img class="js-zoom" src="images/fig-basin.jpg" alt="Schematic drainage basin map with shaded relief, river network and landslide scars" data-caption="Schematic drainage basin map: shaded relief topography, branching river network (navy/cobalt) and landslide scars (terracotta triangles) connected to channels." />
+            <figcaption>
+              <span>Schematic: drainage network and landslide scars on shaded relief.</span>
+              <span class="zoom-hint">Enlarge</span>
+            </figcaption>
           </figure>
         </div>
 
@@ -89,58 +247,95 @@
             <div class="tags"><span>PDAL</span><span>LAStools</span><span>Open3D</span><span>laspy</span><span>CloudCompare</span><span>RTK/PPK GNSS</span></div>
           </div>
           <figure class="topic-fig">
-            <img src="images/fig-canopy.png" alt="Schematic vertical slice of a LiDAR crop canopy with ground points and canopy height profile" />
-            <figcaption>Schematic: vertical LiDAR slice with ground points and canopy height profile (dashed).</figcaption>
+            <img class="js-zoom" src="images/fig-canopy.jpg" alt="Schematic vertical slice of a UAV-LiDAR crop canopy scan with ground returns and canopy height profile" data-caption="Schematic: vertical UAV-LiDAR slice showing ground-return points, crop canopy point cloud returns, and canopy height model (CHM) envelope." />
+            <figcaption>
+              <span>Schematic: vertical LiDAR slice with ground points and canopy height profile.</span>
+              <span class="zoom-hint">Enlarge</span>
+            </figcaption>
           </figure>
         </div>
 
-        <div class="topic" style="grid-template-columns: 1fr;">
+        <div class="topic">
           <div>
             <h3>Earth Observation &amp; Geospatial Automation</h3>
             <p>Google Earth Engine and Python workflows process Sentinel-1 SAR/InSAR (PyGMTSAR, SNAP), Sentinel-2 and Landsat 8/9 archives for terrain deformation, land-use classification, flood inundation and crop moisture-stress monitoring, with automated cloud masking, harmonic trend extraction and multi-decadal basin mosaics.</p>
             <div class="tags"><span>Google Earth Engine</span><span>Sentinel-1/2</span><span>Landsat 8/9</span><span>PyGMTSAR</span><span>Random Forest / SVM</span></div>
           </div>
+          <figure class="topic-fig">
+            <img class="js-zoom" src="images/fig-eo.jpg" alt="Schematic stacked multi-layer Earth Observation satellite data cube over a mountain valley" data-caption="Schematic: multi-layer Earth Observation stack integrating terrain hillshade, InSAR deformation fringes, NDVI vegetation index, and true-color satellite orthomosaic." />
+            <figcaption>
+              <span>Schematic: fused hillshade, InSAR, NDVI and optical EO layers.</span>
+              <span class="zoom-hint">Enlarge</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="consortium-note">
+          <span><strong>MOES–UKRI–NERC Consortium:</strong> Dynamic Risk Forecasts for Multihazard Cascades in the Garhwal Himalaya</span>
+          <span>IIT Kanpur · Durham · Newcastle · Edinburgh · Bristol · Cambridge</span>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="projects">
+    <!-- Selected Projects -->
+    <section class="section" id="projects">
       <div class="wrap">
-        <h2 class="section-title">Selected Projects</h2>
-        <p class="section-sub">A selection of research and delivery work across hazards, LiDAR and earth observation.</p>
-        <div class="proj-grid">
-          <article class="proj">
-            <div class="when">2024 – Present</div>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-sub">A selection of research and delivery work across hazards, LiDAR and earth observation.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="projectFilters" role="group" aria-label="Filter projects">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="hazards">Hazards &amp; Sediment</button>
+            <button class="filter-pill" data-filter="lidar">UAV-LiDAR</button>
+            <button class="filter-pill" data-filter="eo">Earth Observation</button>
+            <button class="filter-pill" data-filter="geoai">GeoAI &amp; GIS</button>
+          </div>
+          <span class="filter-count" id="projectCount">6 projects</span>
+        </div>
+
+        <div class="proj-grid" id="projectGrid">
+          <article class="proj" data-cat="hazards geoai">
+            <span class="when">2024 – Present</span>
             <h3>Alaknanda Basin Cascading Multi-Hazard &amp; Sediment Routing</h3>
             <p>SWAT+ routing coupled with RUSLE erosion, Sediment Connectivity Index and ensemble ML landslide susceptibility across the Garhwal Himalaya.</p>
             <div class="tags"><span>XGBoost</span><span>CNN</span><span>SWAT+</span><span>Python</span></div>
           </article>
-          <article class="proj">
-            <div class="when">R² &gt; 0.82</div>
+
+          <article class="proj" data-cat="lidar geoai">
+            <span class="when">R² &gt; 0.82</span>
             <h3>3D Point Cloud Canopy Profiling for Crop LAI Estimation</h3>
             <p>Vertical LiDAR structural metrics and LAStools ground-vegetation classification to predict cropland Leaf Area Index, validated against LI-COR LAI-2200C.</p>
             <div class="tags"><span>LAStools</span><span>PDAL</span><span>Scikit-learn</span></div>
           </article>
-          <article class="proj">
-            <div class="when">98%+ volumetric accuracy</div>
+
+          <article class="proj" data-cat="lidar">
+            <span class="when">98%+ volumetric accuracy</span>
             <h3>Drone &amp; Satellite Volumetric Audits (Mining &amp; Landfill)</h3>
             <p>Multi-temporal change detection for sand mining compliance in Tamil Nadu (Enforcement Directorate) and the IIT Kanpur landfill using RTK/PPK GNSS and sub-5 cm DTMs.</p>
             <div class="tags"><span>Open3D</span><span>PDAL</span><span>Trimble R8/R12</span></div>
           </article>
-          <article class="proj">
-            <div class="when">2025 – 2026</div>
+
+          <article class="proj" data-cat="eo">
+            <span class="when">2025 – 2026</span>
             <h3>Satellite Crop Phenology &amp; Moisture-Stress Decision Support</h3>
             <p>Automated Google Earth Engine pipeline fusing Sentinel-2 and Landsat 8/9 time series (NDVI, EVI, LAI, LST) for weekly irrigation scheduling.</p>
             <div class="tags"><span>Google Earth Engine</span><span>Sentinel-2</span><span>Landsat</span></div>
           </article>
-          <article class="proj">
-            <div class="when">5 cm DEM</div>
+
+          <article class="proj" data-cat="hazards eo">
+            <span class="when">5 cm DEM</span>
             <h3>Flood Disaster Response &amp; Urban Inundation Modelling</h3>
             <p>UAV, satellite and field sensor data integrated into 5 cm terrain models, urban flood inundation simulations and GIS wetland buffering models (NTT DATA).</p>
             <div class="tags"><span>QGIS</span><span>ArcGIS Pro</span><span>Hydro-simulation</span></div>
           </article>
-          <article class="proj">
-            <div class="when">CAD + GIS</div>
+
+          <article class="proj" data-cat="geoai eo">
+            <span class="when">CAD + GIS</span>
             <h3>ML Land-Use Classification &amp; High-Resolution Property Digitisation</h3>
             <p>Supervised Random Forest and SVM satellite classification with sub-decimeter drone orthomosaics for urban and cadastral boundary mapping.</p>
             <div class="tags"><span>Random Forest</span><span>SVM</span><span>OpenCV</span><span>AutoCAD</span></div>
@@ -149,10 +344,16 @@
       </div>
     </section>
 
-    <section class="section" id="experience">
+    <!-- Experience & Education -->
+    <section class="section alt" id="experience">
       <div class="wrap">
-        <h2 class="section-title">Experience &amp; Education</h2>
-        <p class="section-sub">Industry leadership alongside doctoral research.</p>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Experience &amp; Education</h2>
+            <p class="section-sub">Industry leadership alongside doctoral research.</p>
+          </div>
+        </div>
+
         <div class="two-col">
           <div>
             <h3 class="col-head">Professional</h3>
@@ -175,6 +376,7 @@
               <p>Multispectral, thermal and LiDAR data fusion for vegetation health analytics, DEM generation and volumetric reporting.</p>
             </div>
           </div>
+
           <div>
             <h3 class="col-head">Education</h3>
             <div class="entry">
@@ -200,10 +402,15 @@
       </div>
     </section>
 
-    <section class="section alt" id="skills">
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
       <div class="wrap">
-        <h2 class="section-title">Technical Skills</h2>
-        <p class="section-sub">Tools and instruments used across research and delivery.</p>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-sub">Tools and instruments used across research and delivery.</p>
+          </div>
+        </div>
         <div class="skills">
           <div><h4>AI / ML</h4><p>Scikit-learn, XGBoost, LightGBM, Keras / CNN, Random Forest, SVM, MCDA / AHP, OpenCV</p></div>
           <div><h4>Geospatial Data Science</h4><p>Python, Rasterio, GDAL, GeoPandas, Shapely, RichDEM, NumPy, SciPy, MATLAB</p></div>
@@ -213,19 +420,25 @@
       </div>
     </section>
 
-    <section class="section" id="contact">
+    <!-- Contact -->
+    <section class="section alt" id="contact">
       <div class="wrap contact-box">
         <div>
           <h2>Get in Touch</h2>
           <p>Open to research collaboration, technical advisory and UAV-LiDAR / geospatial AI projects.</p>
           <div class="contact-list">
             <div><b>Address:</b> Department of Earth Science, Indian Institute of Technology Kanpur, UP 208016</div>
-            <div><b>Email:</b> <a href="mailto:ankity22@iitk.ac.in">ankity22@iitk.ac.in</a></div>
+            <div>
+              <b>Email:</b>
+              <a href="mailto:ankity22@iitk.ac.in">ankity22@iitk.ac.in</a>
+              <button class="copy-inline" data-copy="ankity22@iitk.ac.in">Copy</button>
+            </div>
             <div><b>Phone:</b> <a href="tel:+919616019284">+91-9616019284</a></div>
           </div>
         </div>
         <div class="contact-cta">
           <a href="mailto:ankity22@iitk.ac.in?subject=Research%20Collaboration" class="btn btn-solid">Email Ankit Yadav</a>
+          <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener" class="btn btn-line">ResearchGate Profile</a>
           <a href="about.html" class="btn btn-line">Publications &amp; Talks</a>
         </div>
       </div>
@@ -235,13 +448,57 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div>&copy; <span id="year"></span> Ankit Yadav · Department of Earth Science, IIT Kanpur</div>
-      <div>
+      <div class="footer-links">
+        <a href="https://www.researchgate.net/profile/Ankit-Yadav-88" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
         <a href="https://github.com/yankit247" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.kaggle.com/yankit247" target="_blank" rel="noopener">Kaggle</a>
-        <a href="https://orcid.org/0009-0008-8230-6076" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://www.linkedin.com/in/ankit-yadav-273377179" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
   </footer>
+
+  <!-- Citation Modal -->
+  <div class="modal-backdrop" id="citeModal" role="dialog" aria-modal="true" aria-labelledby="citeModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="citeModalTitle">Cite Publication</h3>
+        <button class="icon-btn" id="closeCite" aria-label="Close citation dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <div class="cite-block-label">
+            <span>Formatted Reference</span>
+            <button class="copy-inline" id="copyApaBtn">Copy</button>
+          </div>
+          <div class="cite-box" id="citeApaText"></div>
+        </div>
+        <div>
+          <div class="cite-block-label">
+            <span>BibTeX</span>
+            <button class="copy-inline" id="copyBibBtn">Copy BibTeX</button>
+          </div>
+          <div class="cite-box"><pre id="citeBibText"></pre></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Figure Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Expanded scientific figure">
+    <div class="modal-card lightbox-card">
+      <div class="modal-head">
+        <h3>Figure Preview</h3>
+        <button class="icon-btn" id="closeLightbox" aria-label="Close figure preview">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+        <p class="lightbox-cap" id="lightboxCap"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="main.js"></script>
 </body>
